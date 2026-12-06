@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的第一个网页</title>
+  </head>
+  <body>
+    <style>
+      .card {
+        max-width: 560px;
+        margin: 40px auto;
+        padding: 24px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      }
+      body {
+        background: #f6f6f6(0, 2%, 43%);
+        font-family: system-ui, sans-serif;
+        h1 {
+          color: #1f2937(196, 192, 187);
+          text-align: center;
+        }
+        p {
+          color: #444;
+        }
+        button {
+          padding: 8px 16px;
+          border-radius: 8px;
+          background: #437ebd;
+          color: white;
+          border: none;
+        }
+      }
+    </style>
+    <div class="card">
+      <h1>你好，这是我做的</h1>
+      <p>今天学会了HTML和CSS</p>
+      <ul>
+        <li>标签</li>
+        <li>预览</li>
+      </ul>
+      <button onclick="alert('你好')">点我</button>
+    </div>
+  </body>
+</html>
