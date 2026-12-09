@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>吃什么</title>
+  </head>
+  <body>
+    <h2>今天吃什么</h2>
+    <button onclick="pick()">帮我决定</button>
+    <p id="result">不想想就点我</p>
+    <script>
+      const foods = ["面条", "馄饨", "面包", "汤", "蒸蛋"];
+
+      function pick() {
+        const i = Math.floor(Math.random() * foods.length);
+        document.getElementById("result").textContent = foods[i];
+      }
+    </script>
+    <a href="index.html">← 回首页</a>
+  </body>
+</html>
