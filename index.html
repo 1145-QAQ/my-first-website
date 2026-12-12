@@ -36,18 +36,29 @@
         justify-content: center;
         margin-top: 20px;
       }
-
       .btn {
-        padding: 10px 18px;
+        padding: 10px 22px;
         background: #437ebd;
         color: #fff;
+        border: none;
         border-radius: 8px;
+        font-size: 15px;
+        cursor: pointer;
+        transition:
+          background 0.2s,
+          transform 0.1s;
         text-decoration: none;
-        transition: background 0.2s;
       }
 
+      /* 鼠标悬停 */
       .btn:hover {
         background: #2b6cb0;
+      }
+
+      /* 按下去的那一瞬：更深、往下陷 1px */
+      .btn:active {
+        background: #1f5a96;
+        transform: translateY(1px);
       }
     </style>
     <div class="card">
@@ -56,6 +67,7 @@
       <div class="links">
         <a class="btn" href="food.html">今天吃什么</a>
         <a class="btn" href="1.html">第一个网页</a>
+        <a class="btn" href="notes.html">大肥鱼的小纸条</a>
       </div>
     </div>
   </body>

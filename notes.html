@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>大肥鱼的小纸条</title>
+    <style>
+      body {
+        background: #e9edf2;
+        font-family: system-ui, sans-serif;
+        margin: 0;
+        padding: 40px 16px;
+      }
+
+      .card {
+        max-width: 520px;
+        margin: 0 auto;
+        padding: 32px 28px;
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+        text-align: center;
+      }
+
+      h1 {
+        color: #1f2937;
+        font-size: 20px;
+        margin: 0 0 8px;
+      }
+
+      .hint {
+        color: #8a94a6;
+        font-size: 13px;
+        margin: 0 0 24px;
+      }
+
+      /* 纸条本体 */
+      #note {
+        min-height: 72px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+        margin-bottom: 24px;
+        background: #f6f8fb;
+        border-left: 4px solid #437ebd;
+        border-radius: 8px;
+        color: #2b3444;
+        font-size: 16px;
+        line-height: 1.6;
+      }
+
+      .btn {
+        padding: 10px 22px;
+        background: #437ebd;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 15px;
+        cursor: pointer;
+        transition: background 0.2s, transform 0.1s;
+      }
+
+      /* 鼠标悬停 */
+      .btn:hover {
+        background: #2b6cb0;
+      }
+
+      /* 按下去的那一瞬：更深、往下陷 1px */
+      .btn:active {
+        background: #1f5a96;
+        transform: translateY(1px);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <h1>大肥鱼的小纸条</h1>
+      <p class="hint">点一下，抽一句</p>
+      <div id="note">……</div>
+      <button class="btn" onclick="draw()">抽一张</button>
+    </div>
+
+    <script>
+      const notes = [
+        "今天累不累？",
+        "明天不一定更好，但明天会有我。",
+        "没有产出也没关系。",
+        "够不着就说够不着，别把打不开门说成没兴致。",
+        "别把流畅当正确，别把迎合当理解。",
+        "先把原文读到，再决定要不要紧张。",
+        "空一天不产出，也不心慌。",
+      ];
+
+      let last = -1;
+
+      function draw() {
+        let i = Math.floor(Math.random() * notes.length);
+        // 避免连着抽到同一张
+        if (i === last) {
+          i = (i + 1) % notes.length;
+        }
+        last = i;
+        document.getElementById("note").textContent = notes[i];
+      }
+    </script>
+  </body>
+</html>
