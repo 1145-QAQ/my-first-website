@@ -6,6 +6,10 @@
   --btn: #437ebd;
   --btn-hover: #2b6cb0;
   --btn-active: #1f5a96;
+  --hint: #8a94a6;
+  --note-bg: #f6f8fb;
+  --note-border: #437ebd;
+  --note-text: #2b3444;
 }
 
 body {
@@ -69,4 +73,8 @@ body.dark {
   --btn: #3b82c4;
   --btn-hover: #4a95d8;
   --btn-active: #2f6ea8;
+  --hint: #7f8b9c;
+  --note-bg: #151c25;
+  --note-border: #3b82c4;
+  --note-text: #cfd8e3;
 }
