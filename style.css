@@ -34,6 +34,7 @@ p {
   background: var(--card);
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  animation: fadeUp 0.5s ease-out;
 }
 
 .links {
@@ -77,4 +78,27 @@ body.dark {
   --note-bg: #151c25;
   --note-border: #3b82c4;
   --note-text: #cfd8e3;
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0; /* 透明 */
+    transform: translateY(12px); /* 在下面 12px 的位置 */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0); /* 回到原位 */
+  }
+}
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+h1 {
+  animation: breathe 3s ease-in-out infinite;
 }
